@@ -96,6 +96,7 @@ nav a:hover{color:var(--ink)}
 .tag.soon{background:transparent;color:var(--porch);box-shadow:inset 0 0 0 1.5px var(--porch)}
 @media (max-width:980px){.shelf{grid-template-columns:1fr}}
 @media (max-width:520px){.book{grid-template-columns:1fr}.book img{max-width:240px}}
+@media (min-width:981px){.shelf{grid-template-columns:repeat(3,minmax(0,1fr));gap:32px}.book{grid-template-columns:1fr;gap:18px;align-content:start}.book img{max-width:280px}}
 
 /* story */
 .story{padding-block:80px}
@@ -170,7 +171,7 @@ footer .sel{user-select:all}
         <div class="inner">
           <span class="eyebrow">Bedtime books for firefighter families</span>
           <h1>When Daddy's at the station, <em>we pray.</em></h1>
-          <p>Picture books written by a Tampa firefighter for his two girls, about the nights he's on shift and the days he's home.</p>
+          <p>Picture books written by a Tampa firefighter for his two girls, about the nights he's on shift, the days he's home and the crew at the station.</p>
           <div class="ctas">
             <a class="btn btn-red" href="#books">See the books</a>
             <a class="btn btn-line" href="#prayer-card">Free prayer card</a>
@@ -228,6 +229,16 @@ footer .sel{user-select:all}
             <a class="btn btn-red" href="https://www.amazon.com/s?k=When+Daddy%27s+at+the+Station+A+Christmas+Story+Anthony+Fonseca" target="_blank" rel="noopener">Buy on Amazon</a>
           </div>
         </article>
+        <article class="book">
+          <img src="img/book3.jpg" alt="Cover of Daddy, Tell Me About Captain Mike">
+          <div class="info">
+            <span class="tag">New</span>
+            <h3>Daddy, Tell Me About Captain Mike</h3>
+            <span class="sub">Funny Firehouse Bedtime Stories for Firefighter Families</span>
+            <p>Captain Mike is the strongest firefighter at the station. He knows, because he tells everybody. Every single day. Then Chief puts his coffee down. Four funny firehouse stories that end with a real rescue and a bedtime prayer. Ages 3 to 8.</p>
+            <a class="btn btn-red" href="https://www.amazon.com/s?k=Daddy%2C+Tell+Me+About+Captain+Mike+Anthony+Fonseca" target="_blank" rel="noopener">Buy on Amazon</a>
+          </div>
+        </article>
       </div>
     </div>
   </section>
@@ -276,6 +287,7 @@ footer .sel{user-select:all}
           <div><dt>SPARKY</dt><dd>Means well. Usually tangled in something, often holding a dinner roll.</dd></div>
           <div><dt>EDDIE</dt><dd>The rookie. Still learning, always first to volunteer.</dd></div>
           <div><dt>DUTCH</dt><dd>Steady hands, famous mustache, a joke for every shift.</dd></div>
+          <div><dt>CAPTAIN MIKE</dt><dd>The strongest firefighter at the station. He knows, because he tells everybody.</dd></div>
           <div><dt>TINY</dt><dd>Not tiny. Runs the station kitchen in his chef hat.</dd></div>
         </dl>
       </div>
